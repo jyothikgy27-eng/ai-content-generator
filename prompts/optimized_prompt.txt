@@ -1,0 +1,15 @@
+Generate Instagram caption, LinkedIn post, and blog outline (3-5 points).
+
+Constraints:
+- Topic: {topic}
+- Tone: {tone}
+- Audience: {audience}
+- Max 150 words
+- No repetition
+
+Return JSON:
+{
+"instagram_caption":"",
+"linkedin_post":"",
+"blog_outline":[]
+}
